@@ -1,0 +1,4 @@
+upstream: https://github.com/octokit/graphql-action
+commit: b3c899fa16494df37a557457a2220f558458e099
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
